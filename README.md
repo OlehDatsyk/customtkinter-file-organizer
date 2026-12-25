@@ -4,7 +4,7 @@ A simple desktop GUI application that automatically sorts the files in a folder 
 
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-![License](https://img.shields.io/badge/license-see%20LICENSE-lightgrey)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 ## Features
 
@@ -81,4 +81,5 @@ Issues and pull requests are welcome. Please see `PROJECT_REVIEW.md` for a list 
 
 ## License
 
-See the `LICENSE` file for details. _(No LICENSE file currently exists in this repository - see `PROJECT_REVIEW.md` for why you should add one.)_
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
